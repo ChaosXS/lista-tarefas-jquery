@@ -48,7 +48,7 @@
         e.preventDefault();
         const nomeTarefa = $('#tarefa').val().trim();
         if (nomeTarefa !== '') {
-            $('#listaTarefas').append('<li>' + nomeTarefa + '</li>');
+            $('#listaTarefas').append($('<li>').text(nomeTarefa));
             $('#tarefa').val('');
         }
         });
