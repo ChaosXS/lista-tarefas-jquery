@@ -1,5 +1,8 @@
 # Lista de tarefas com jQuery
 
+![HTML5](https://img.shields.io/badge/HTML5-7C3AED?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-7C3AED?style=for-the-badge&logo=css3&logoColor=white) ![jQuery](https://img.shields.io/badge/jQuery-7C3AED?style=for-the-badge&logo=jquery&logoColor=white)
+
+
 Aplicação web simples para praticar manipulação do DOM e eventos de formulário com jQuery.
 
 ## Funcionalidades
